@@ -11,7 +11,7 @@ Make a commands file (commands.json) and commands handler (handler.js) as same w
 ### 2. Make a package.json
 ```
 {
-  "name": "denhub-device-",
+  "name": "denhub-device-XXX",
   "description": "YOUR-DESCRIPTION",
   "version": "0.0.1",
   "author": "YOUR-NAME",
@@ -30,7 +30,7 @@ NOTE: Don't forget to add the dependent modules to the dependencies field of pac
 ### 3. Publish to npm or GitHub
 Let publish the your module directory to npm or repository on GitHub.
 
-Please give a name as "denhub-device-xxx"  (e.g. denhub-device-rpi-gpio) to your module.
+Please give a name as "denhub-device-XXX"  (e.g. denhub-device-rpi-gpio) to your module.
 
 ### 4. Try to install to a device
 
