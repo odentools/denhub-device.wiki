@@ -33,7 +33,7 @@ Example:
 "deviceType": "signage"
 ```
 
-### deviceToken
+## deviceToken
 
 The device token that generated on your denhub-server.
 Or, you can also be left empty this field.
