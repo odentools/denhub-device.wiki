@@ -1,8 +1,9 @@
 Welcome to the denhub-device wiki!
 
 ## Operation
-* [config.json](Operation-config.json)
+* [handler.js](Operation-handler.js) - Denhub Commands Handler
+* [config.json](Operation-config.json) - Configuration file
+* [commands.json](Operation-commands.json) - Commands definition file
 
 ## Development
 * Denhub Plugin
-* [Denhub Commands Handler](DenhubCommandsHandler)
