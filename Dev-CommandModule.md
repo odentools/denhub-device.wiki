@@ -8,7 +8,11 @@ put together to a new package and publish it.
 ### 1. Make a commands.json & handler.js
 Make a commands file (commands.json) and commands handler (handler.js) as same with generally.
 
-### 2. Make a package.json
+### 2. Give a name
+
+Please give a name as "denhub-device-XXX"  (e.g. denhub-device-rpi-gpio) to your module.
+
+### 3. Make a package.json
 ```
 {
   "name": "denhub-device-XXX",
@@ -27,12 +31,16 @@ Make a commands file (commands.json) and commands handler (handler.js) as same w
 
 NOTE: Don't forget to add the dependent modules to the dependencies field of package.json.
 
-### 3. Publish to npm or GitHub
+### 4. Publish to npm or GitHub
 Let publish the your module directory to npm or repository on GitHub.
 
-Please give a name as "denhub-device-XXX"  (e.g. denhub-device-rpi-gpio) to your module.
+You must to include the following files.
 
-### 4. Try to install to a device
+* commands.json
+* handler.js
+* package.json
+
+### 5. Try to install to a device
 
 #### npm
 
