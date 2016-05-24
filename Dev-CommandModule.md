@@ -1,6 +1,6 @@
 # Development / Command Module
 
-In denhub-device, your commands file and command handler can be
+In denhub-device, your commands file (commands.json) and command handler (handler.js) can be
 put together to a new package and publish it.
 
 ## How to Make the Command Module
