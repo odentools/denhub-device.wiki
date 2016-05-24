@@ -10,4 +10,4 @@ Welcome to the denhub-device wiki!
 
 ----
 
-HINT: About documents for the server, please refer [denhub-server wiki](https://github.com/odentools/denhub-server/wiki).
+HINT: About documents for the server, please refer to [denhub-server wiki](https://github.com/odentools/denhub-server/wiki).
