@@ -7,3 +7,7 @@ Welcome to the denhub-device wiki!
 
 ## Development
 * Denhub Plugin
+
+----
+
+HINT: About documents for the server, please refer [denhub-server](https://github.com/odentools/denhub-server) wiki.
