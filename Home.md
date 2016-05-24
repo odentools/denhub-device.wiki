@@ -6,6 +6,7 @@ Welcome to the denhub-device wiki!
 * [commands.json](Operation-commands.json) - Commands definition file
 
 ## Development
+* [Command Module](Dev-CommandModule) - Development of your command module
 * Denhub Plugin
 
 ----
