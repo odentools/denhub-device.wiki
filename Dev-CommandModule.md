@@ -13,7 +13,10 @@ Make a commands file (commands.json) and commands handler (handler.js) as same w
 Please give a name as "denhub-device-XXX"  (e.g. denhub-device-rpi-gpio) to your module.
 
 ### 3. Make a package.json
-```
+Make a package.json as follows.
+In addition, other fields also can be written as you want.
+
+```json
 {
   "name": "denhub-device-XXX",
   "description": "YOUR-DESCRIPTION",
