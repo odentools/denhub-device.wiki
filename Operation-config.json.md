@@ -27,8 +27,10 @@ An example is available in [README](https://github.com/odentools/denhub-device/b
 ## isDebugMode
 
 ## reconnectDelayTime
+Interval time (millisec) for reconnecting to server. Default: 5000
 
 ## restartDelayTime
+Interval time (millisec) for restarting when the fatal error occurred. Default: 6000
 
 ----
 
